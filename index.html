@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ARTEX is an open-source, self-hosted security assessment project with evidence-backed findings.">
+  <meta name="theme-color" content="#10191c">
+  <title>ARTEX — Open-source security assessment</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --canvas: #10191c;
+      --panel: #1a272a;
+      --line: #394c50;
+      --ink: #f1f7f4;
+      --muted: #b8c9c6;
+      --accent: #c6f174;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+    a { color: inherit; text-underline-offset: .25em; }
+    a:hover { color: var(--accent); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+    .wrap { width: min(70rem, 100% - 3rem); margin-inline: auto; }
+    .site-header { border-bottom: 1px solid var(--line); }
+    .header-row, .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: .5rem 1.5rem;
+      padding-block: 1.1rem;
+    }
+    .wordmark {
+      color: var(--accent);
+      font: 700 .95rem/1.4 ui-monospace, monospace;
+      letter-spacing: .15em;
+    }
+    .hero {
+      padding-block: clamp(3.5rem, 9vw, 8rem);
+      border-bottom: 1px solid var(--line);
+      background: radial-gradient(ellipse at 88% 0%, #263a2c, transparent 60%);
+    }
+    h1, h2, h3, p { margin: 0; }
+    h1 {
+      font-size: clamp(4.5rem, 15vw, 10rem);
+      font-weight: 790;
+      letter-spacing: -.075em;
+      line-height: .9;
+    }
+    .lede {
+      margin-top: 1.65rem;
+      max-width: 35rem;
+      color: var(--muted);
+      font-size: clamp(1.15rem, 3vw, 1.55rem);
+    }
+    .button {
+      display: inline-block;
+      margin-top: 1.7rem;
+      border-radius: .35rem;
+      padding: .65rem 1rem;
+      background: var(--accent);
+      color: var(--canvas);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .button:hover { color: var(--canvas); background: #e0ffa2; }
+    .overview { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+    h2 { font-size: clamp(1.65rem, 4vw, 2.2rem); letter-spacing: -.035em; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+      gap: 1rem;
+      margin-top: 1.1rem;
+    }
+    .card {
+      padding: 1.25rem;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: .55rem;
+    }
+    .card h3 { margin-bottom: .35rem; font-size: 1.1rem; }
+    .card p, .site-footer { color: var(--muted); }
+    .site-footer { border-top: 1px solid var(--line); font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <span class="wordmark">ARTEX</span>
+      <a href="https://github.com/bukharian/ARTEX">GitHub repository</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <h1 id="project-title">ARTEX</h1>
+        <p class="lede">An open-source, self-hosted security assessment project with findings you can review against recorded evidence.</p>
+        <a class="button" href="https://github.com/bukharian/ARTEX">View source on GitHub</a>
+      </div>
+    </section>
+
+    <section class="wrap overview" aria-labelledby="overview-title">
+      <h2 id="overview-title">Project overview</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Evidence-backed findings</h3>
+          <p>ARTEX associates findings with recorded evidence to support review and reporting.</p>
+        </article>
+        <article class="card">
+          <h3>Self-hosted architecture</h3>
+          <p>The project includes a Go backend, a Next.js interface, and PostgreSQL storage.</p>
+        </article>
+        <article class="card">
+          <h3>Model-agnostic design</h3>
+          <p>ARTEX supports multiple model providers, including locally hosted models.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>ARTEX is a community continuation of the original project.</p>
+      <a href="https://github.com/bukharian/ARTEX/blob/main/LICENSE">AGPL-3.0 license</a>
+    </div>
+  </footer>
+</body>
+</html>
